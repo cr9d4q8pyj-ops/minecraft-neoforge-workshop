@@ -1,11 +1,13 @@
 # Simurail 0.1.4 高速行驶修改
 
-基于作者最新发布的 **0.1.4+mc1.21.1 Beta（2026-11-18）**。
+首次使用请先看[下载 → 补依赖 → 构建 → 安装教程](README.md)，本页记录改动原理与历史验证。
+
+基于归档时选用的 **0.1.4+mc1.21.1 Beta（2026-11-18）**。
 
 - GitHub 源码：https://github.com/Crystaelix/Create-Simurail
 - 基线提交：`369a05004e859de15a59947204e941c0a5c48659`
 - 发布页：https://modrinth.com/mod/create-simurail/version/FxqnnYs6
-- 源码目录：`Create-Simurail`，工作分支 `highspeed-stability-0.1.4`。
+- 源码目录：`Create-Simurail`，原开发分支名 `highspeed-stability-0.1.4`（本仓库仅保留源码快照）。
 - 下载信息及 SHA-512 校验值：`SOURCE_INFO.json`。
 
 ## 这版调整了什么
@@ -39,9 +41,9 @@
 
 `highspeed-patch` 使用已校验的官方 0.1.4 JAR 作为基线，重新编译两个修改过的 GitHub 源文件及其内部类，再合并回完整模组。其余类和资源取自官方发布包。构建脚本不会发布到外部平台，也不需要作者的发布凭据。
 
-两个基线源文件已经与作者发布的 0.1.4 `-sources.jar` 逐字核对一致。完整 GitHub 源码、原始发布包及源码包均在本目录保留。
+两个基线源文件已经与作者发布的 0.1.4 `-sources.jar` 逐字核对一致。本目录保留修改后的 GitHub 源码快照；原始发布包和源码 JAR 未上传，需按教程补齐构建输入。
 
-此构建工程复用上级目录的 Gradle Wrapper、Java 21 和缓存，NeoForge 编译环境为 21.1.267。上游原始构建文件保留在 `Create-Simurail/build.gradle`。
+此构建工程复用上级目录的 Gradle Wrapper；Java 21 与依赖缓存需使用者自行准备，NeoForge 编译环境为 21.1.267。上游原始构建文件保留在 `Create-Simurail/build.gradle`。
 
 ## 本次验证结果
 

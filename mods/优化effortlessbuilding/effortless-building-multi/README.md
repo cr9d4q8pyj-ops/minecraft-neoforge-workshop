@@ -1,3 +1,7 @@
+## 本仓库修复版的使用入口
+
+此目录是已修改的上游源码快照。请下载整个仓库，保留父目录 `优化effortlessbuilding/` 内的快速构建工程；准备原版 4.2 JAR 后构建，取 `sphere-fix/build/libs/effortlessbuilding-neoforge-1.21.1-4.2-spherefix.1.jar`，替换游戏实例 `mods/` 中旧版。Windows/macOS/Linux 命令与完整步骤见[父目录安装教程](../README.md)。下方保留上游功能介绍。
+
 Many mods make it easier to break blocks, but not many focus on placing them. Even the most experienced players still often place blocks one by one. This mod makes building easier by providing tools like mirrors, arrays, build modes and a block randomizer.
 
 * Place and break multiple blocks at once

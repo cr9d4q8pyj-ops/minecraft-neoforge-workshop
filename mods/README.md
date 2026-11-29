@@ -4,6 +4,48 @@ Minecraft Java 版 **1.21.1 / NeoForge 21.1.267 / Java 21** 模组，当前版�
 
 只处理玩家自己已驯服的狗（狼）和猫。
 
+## 1. 下载哪个文件夹
+
+按[通用下载教程](../docs/下载与安装.md)下载整个仓库并解压。本模组工程是 **`mods/` 本身**，不是下面的两个优化子目录。至少需要保留 `mods/src/`、`mods/gradle/`、`build.gradle`、`settings.gradle`、`gradle.properties`、`gradlew`、`gradlew.bat` 和 `dev.sh`。
+
+本仓库没有附带现成的 Better Pets JAR；需要先构建。除了 Gradle 自动下载的依赖，Better Pets 不需要手工准备其他模组的原版 JAR。
+
+## 2. 如何构建
+
+安装 **JDK 21**，确认 `java -version` 和 `javac -version` 均为 21。以下从**仓库根目录**开始，按系统选一组；首次构建需要联网，不使用 `--offline`。
+
+Windows PowerShell：
+
+```powershell
+cd mods
+.\gradlew.bat build --console=plain
+```
+
+macOS/Linux：
+
+```sh
+cd mods
+chmod +x dev.sh gradlew
+./dev.sh build --console=plain
+```
+
+出现 `BUILD SUCCESSFUL` 后，取安装成品：
+
+```text
+mods/build/libs/betterpets-1.21.1-0.2.0.jar
+```
+
+同目录的 `betterpets-1.21.1-0.2.0-sources.jar` 是源码包，不用于游戏安装。
+
+## 3. 如何导入游戏
+
+1. 在启动器中准备 **Minecraft 1.21.1 + NeoForge 21.1.267** 实例，启动一次后退出。不要选择 Forge/Fabric 实例。
+2. 在启动器内打开该实例的游戏目录，进入其 `mods/`。将刚生成的 `betterpets-1.21.1-0.2.0.jar` 复制进去，不解压。
+3. 如果已经有旧 Better Pets，将旧版移到游戏目录外备份；同一实例只保留一个版本。联机时客户端和服务端都安装 0.2.0。
+4. 启动游戏，在模组列表确认“更好的宠物”。进入测试世界，先驯服一只狼或猫，靠近至 8 格内按 **Tab**，检查宠物菜单；再试空手潜行右键抚摸。
+
+源码工程目录 `mods/` 与游戏实例的 `mods/` 不是同一个目录。只复制成品 JAR，不要复制源码工程。定位实例和排错见[通用安装说明](../docs/下载与安装.md)。
+
 ## 使用方法
 
 - **Tab**：打开宠物指令菜单。优先选择准星指向、8 格内的自家宠物，否则选择 8 格内最近的一只。附近没有符合条件的宠物时，保留原版玩家列表。
@@ -40,23 +82,9 @@ Minecraft Java 版 **1.21.1 / NeoForge 21.1.267 / Java 21** 模组，当前版�
 
 完整接入示例见 [docs/API.md](docs/API.md)。社区接口不依赖客户端界面类，后续内置功能也走同一套注册接口。
 
-## 开发与打包
+## 开发调试
 
-```bash
-./dev.sh build
-./dev.sh runClient
-```
-
-本机依赖已经缓存，也可使用 `./dev.sh build --offline`。产物为：
-
-```text
-build/libs/betterpets-1.21.1-0.2.0.jar
-build/libs/betterpets-1.21.1-0.2.0-sources.jar
-```
-
-同一次安装只保留一个版本的 Better Pets JAR；客户端和服务端均安装 0.2.0。
-
-`dev.sh` 优先使用项目内 `.tools/jdk-21/Contents/Home`，然后使用系统 JDK。在 IntelliJ IDEA 中打开项目并将 Project SDK、Gradle JVM 设为 Java 21；本机可直接选择上述 JDK 目录。Windows 使用 JDK 21 和 `gradlew.bat build`。
+在 `mods/` 下使用 `./dev.sh runClient`（macOS/Linux），或 `.\gradlew.bat runClient`（Windows PowerShell）启动开发客户端。源码目录未附本机 JDK 和缓存；请自行准备 JDK 21。IntelliJ IDEA 的 Project SDK 和 Gradle JVM 都设为 Java 21。仅在依赖已经完整缓存时才考虑离线构建。
 
 服务端世界配置：`serverconfig/betterpets-server.toml`，包含狗、猫交互及地毯功能的开关。首次加载世界后生成。
 

@@ -1,5 +1,7 @@
 # Effortless Building 球体修复版
 
+首次使用请先看[下载 → 补依赖 → 构建 → 安装教程](README.md)，本页记录技术原理与历史验证。
+
 适用于 **Minecraft 1.21.1 + NeoForge**，基于官方 4.2，修改版标记为 **4.2-spherefix.1**。
 
 上游源码：https://github.com/Requios/effortless-building-multi
@@ -35,17 +37,17 @@ r = sqrt((dx² + dy² + dz²) / (dx²/a² + dy²/b² + dz²/c²))
 
 ## 源码及构建
 
-完整 GitHub 源码在 `effortless-building-multi/`，分支为 `sphere-geometry-fix-4.2`；改动补丁为 `sphere-geometry-fix.patch`。版本及来源信息见 `SOURCE_INFO.json`。
+已修改的 GitHub 源码快照在 `effortless-building-multi/`（原开发分支名为 `sphere-geometry-fix-4.2`，本仓库不包含该嵌套 Git 分支）；改动补丁为 `sphere-geometry-fix.patch`。版本及来源信息见 `SOURCE_INFO.json`。
 
 ```bash
 ./build-sphere-fix.sh
 python3 tests/run_geometry_tests.py
 ```
 
-快速构建项目 `sphere-fix/` 将共享 Sphere.java 转换为原包使用的 NeoForge 包名前缀，重新编译该类并与原版 4.2 其余内容合并。原包作为构建输入一并保留。修改的源码也嵌入成品 JAR 的 `META-INF/effortlessbuilding-spherefix/source/`。
+快速构建项目 `sphere-fix/` 将共享 Sphere.java 转换为原包使用的 NeoForge 包名前缀，重新编译该类并与原版 4.2 其余内容合并。原包是必要构建输入，但未上传本仓库；需按安装教程下载并放回指定位置。修改的源码也嵌入成品 JAR 的 `META-INF/effortlessbuilding-spherefix/source/`。
 
-在当前工作区，脚本复用上级的 Java 21、Gradle 和缓存。解压完整源码包独立构建时，安装 64 位 JDK 21，设置 `JAVA_HOME` 后运行同一脚本；Gradle 会下载所需依赖。也可以使用完整上游工程内的 Gradle 构建 common/neoforge 项目。
+原开发环境的脚本复用上级 Java 21、Gradle 和缓存；GitHub 下载不包含这些本机依赖。解压完整源码包独立构建时，安装 64 位 JDK 21，设置 `JAVA_HOME` 后运行同一脚本；Gradle 会下载所需依赖。也可以使用完整上游工程内的 Gradle 构建 common/neoforge 项目。
 
 ## 许可
 
-原项目及本修改均遵循 **LGPL-3.0-only**。原始许可和版权信息保留在源码及 JAR 中；修改记录见 `effortless-building-multi/SPHERE_FIX_CHANGES.md`。完整源码压缩包随修复版提供。
+原项目及本修改均遵循 **LGPL-3.0-only**。原始许可和版权信息保留在源码及 JAR 中；修改记录见 `effortless-building-multi/SPHERE_FIX_CHANGES.md`。本仓库保留完整源码快照，原开发环境的源码压缩包未上传。
