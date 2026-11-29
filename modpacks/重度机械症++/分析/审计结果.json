@@ -1,0 +1,128 @@
+{
+  "用途": "Minecraft 1.21.1 NeoForge；32GB DDR4 / i5-14600KF / RTX 5060；主机开存档并通过 PCL 联机，4至5人。保留玩法与画质，防止持续掉刻、内存换页或过热降频。",
+  "审核范围": "导出包静态分析、Modrinth版本平台元数据、重点 JAR 实际依赖声明与哈希核验。尚无 Windows 主机运行数据、存档 serverconfig、温度或实际网络测速，不能据此承诺帧率与 TPS。",
+  "统计": {
+    "导出依赖": {
+      "minecraft": "1.21.1",
+      "neoforge": "21.1.248"
+    },
+    "索引模组路径": 222,
+    "内置模组路径": 7,
+    "总模组路径": 229,
+    "建议清理后总模组路径": 224,
+    "索引与内置文件同路径冲突": []
+  },
+  "确认的问题": {
+    "完全重复文件": [
+      {
+        "保留": "mods/[末地乐事] ends_delight-2.6.1+neoforge.1.21.1.jar",
+        "建议移除": [
+          "mods/ends_delight-2.6.1+neoforge.1.21.1.jar"
+        ],
+        "证据": "导出索引 SHA-512 完全相同",
+        "sha512": "1cb6893f285ce3bc3b2ab19e355ca14bb409e2b078e202ee273e722357494a68b156be097cbd3ceae860e985787fe37b053446bc1258884e831d7b01b4ad76a9"
+      },
+      {
+        "保留": "mods/[森罗物语：厨房] kaleidoscopecookery-1.6.0-neoforge+mc1.21.1.jar",
+        "建议移除": [
+          "mods/kaleidoscopecookery-1.6.0-neoforge+mc1.21.1.jar"
+        ],
+        "证据": "导出索引 SHA-512 完全相同",
+        "sha512": "b562f73395f70d39fb26d89ca62a5b5cebe7d66b11e8930217f0daf03fdcea617629728f55e4c8ced690406204c44462a8a568e5c15f05f5940274904ce0b77f"
+      },
+      {
+        "保留": "mods/[森罗物语：酒馆] kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar",
+        "建议移除": [
+          "mods/kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar"
+        ],
+        "证据": "导出索引 SHA-512 完全相同",
+        "sha512": "2481f11727ee303004d2e849739651f63bc28493a79d2e6a784f45632fc92e27ce4a43cc3b08b71740aa1f2a1879c15cc097c65d7a95d9d642c4a9958df6c473"
+      },
+      {
+        "保留": "mods/[森罗物语：兼容] kaleidoscope_compat-2.9.7-neoforge+mc1.21.1-Patch.2.jar",
+        "建议移除": [
+          "mods/kaleidoscope_compat-2.9.7-neoforge+mc1.21.1-Patch.2.jar"
+        ],
+        "证据": "导出索引 SHA-512 完全相同",
+        "sha512": "c7aeb8c26cf8d27dafd7dc418a84818d90c369d89924a59657cb09a5b054db563b9b0dbc2443ed528aef5187023499901ec0a61939df36a90e27aa09cff9a660"
+      }
+    ],
+    "同模组双版本": {
+      "建议移除": "mods/architectury-13.0.8-neoforge.jar",
+      "保留": "mods/architectury-13.0.11-neoforge.jar",
+      "证据": "两个官方文件哈希核验通过，实际 neoforge.mods.toml 均声明 modId=architectury。"
+    },
+    "备份范围": {
+      "文件": "overrides/config/simplebackups-common.toml",
+      "值": "to_ignore.ignored_paths = [\"DIM1\"]",
+      "影响": "末地目录被排除在备份之外。如需完整世界恢复，应将末地纳入备份；这不是帧率问题。"
+    }
+  },
+  "确认保留": {
+    "修复模组_SHA256": {
+      "overrides/mods/effortlessbuilding-neoforge-1.21.1-4.2-spherefix.1.jar": "3db50dc47a52e5803760a161dd60f9ccf52a1e098bd6e59184c0bc2e1b17ddb9",
+      "overrides/mods/simurail-0.1.4+mc1.21.1-highspeed.1.jar": "6e950c605ea266fa8f719eb1c18501d05d56cc02daf2bf0dc3408fd3cf0245b0"
+    },
+    "LMFT": "文件名含1.21.9，但官方版本声明覆盖1.21.1，不因文件名移除。",
+    "FlatBedrock": "Modrinth仅标1.21，实际Minecraft依赖范围为[1.21,)，不能仅据发布标签判定1.21.1不兼容。",
+    "飞船核心依赖": "Aeronautics bundled 1.3.2 内含 Aeronautics、Offroad、Simulated，不内含 Sable；独立 Sable 2.0.6 应保留。核心要求 Create >=6.0.10、NeoForge >=21.1.228，包内满足。",
+    "性能模组": "ByePregen 1.1.3.3 显式兼容 C2ME >=0.4.0-alpha.0.116，包内 alpha.0.123 满足。不因同属优化模组批量删除。",
+    "脚本": "13个KubeJS server_scripts和4个startup_scripts；简单静态检索未发现 ServerEvents.tick / LevelEvents.tick / PlayerEvents.tick 等逐刻处理器，不等同于性能实测。"
+  },
+  "设置建议": {
+    "PCL内存": {
+      "导出值": {
+        "VersionRamType": 1,
+        "VersionRamCustom": 28
+      },
+      "按官方映射计算_GiB": 11,
+      "建议": "先保留11GiB；若多人实测频繁GC且堆持续接近上限，可升到12至14GiB。Sable原生内存与系统仍需堆外余量。",
+      "官方源码": "https://github.com/Meloong-Git/PCL/blob/main/Plain%20Craft%20Launcher%202/Pages/PageInstance/PageInstanceSetup.xaml.vb"
+    },
+    "视距": {
+      "renderDistance": 14,
+      "simulationDistance": 8,
+      "建议": "保留作为起点，目前没有实测依据要求降低。"
+    },
+    "帧率": {
+      "当前": 260,
+      "建议": "根据显示器刷新率锁帧，例如144或165；高刷且负载稳定时可保留更高上限。"
+    },
+    "光影": {
+      "enableShaders": false,
+      "建议": "当前关闭；如开启，需按分辨率和具体光影实测。"
+    },
+    "DH": {
+      "LOD半径_区块": 256,
+      "线程数": 2,
+      "线程运行占比": 0.5,
+      "服务端过慢时暂停生成": true,
+      "建议": "保留现有远景与后台生成配置，多人快速探索时观察前台生成和物理负载。",
+      "每玩家上传上限_KB每秒": 500,
+      "总带宽上限_KB每秒": 0,
+      "4位来宾同时达到上限时约_Mbps": 16,
+      "网络条件": "此为远景上传上限合计，不代表实际持续占用；另有游戏流量及协议开销。上行或PCL转发带宽紧张时，再降低远景上传限额。"
+    },
+    "C2ME": {
+      "globalExecutorParallelism": "default",
+      "建议": "先保留自动，不在无实测依据时砍并发。"
+    },
+    "跑图": "可在正式联机前，用已安装 Chunky 分批预生成基地及常用路线附近地形；预生成期间本身会提高负载，正式游玩前暂停或完成。预生成不能解决机械、实体、物理计算。",
+    "机械物理": "保留飞船和列车玩法、现有物理步数。先检查同时活动的载具、复杂碰撞与常加载工厂；仅凭最大装配方块数128000不能推断当前负载。",
+    "存档配置": "导出包未携带存档serverconfig；config内*-server.toml是否生效需以实际世界配置为准。"
+  },
+  "多人验收": {
+    "场景": "4至5人正常活动，包含基地机械运行、列车或飞船运动，以及分散探索。",
+    "服务端性能": "在主机世界内运行 /spark tps；观察持续掉TPS和tick耗时。20TPS每tick预算50ms。",
+    "采样命令": "/spark profiler start --timeout 120",
+    "官方指令文档": "https://spark.lucko.me/docs/Command-Usage",
+    "判读": "TPS正常但帧率低，优先查客户端渲染；TPS正常但别人回弹或掉线，优先查网络；持续tick超预算，再定位区块生成、机械、物理或实体。"
+  },
+  "产物说明": "建议索引.modrinth.index.json 仅移除4个同哈希重复路径及 Architectury 13.0.8，共5条；只是可审阅的索引草案，不是可直接导入的完整 mrpack。",
+  "参考": {
+    "LMFT": "https://modrinth.com/mod/lmft/version/poGMd0AE",
+    "ByePregen": "https://www.curseforge.com/minecraft/mc-mods/bye-pregen",
+    "Chunky": "https://github.com/pop4959/Chunky/wiki/Pregeneration",
+    "Iris": "https://modrinth.com/mod/iris/version/KduFYu4t"
+  }
+}

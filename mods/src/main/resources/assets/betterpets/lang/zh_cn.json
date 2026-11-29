@@ -1,0 +1,15 @@
+{
+  "key.betterpets.menu": "打开宠物指令菜单",
+  "key.categories.betterpets": "更好的宠物",
+  "gui.betterpets.title": "宠物指令",
+  "gui.betterpets.health": "生命值：%s / %s",
+  "gui.betterpets.waiting": "当前指令：等待",
+  "gui.betterpets.following": "当前指令：跟随",
+  "gui.betterpets.no_commands": "当前没有可用指令",
+  "command.betterpets.pet": "抚摸",
+  "command.betterpets.follow": "跟随主人",
+  "command.betterpets.stay": "原地等待",
+  "command.betterpets.stop_attack": "停止追击并等待",
+  "command.betterpets.remove_carpet": "取下地毯装饰",
+  "message.betterpets.command_failed": "宠物指令执行失败，请查看服务端日志。"
+}

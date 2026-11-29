@@ -1,0 +1,13 @@
+{
+  "upstream_repository": "https://github.com/Requios/effortless-building-multi",
+  "upstream_branch": "1.21.1",
+  "upstream_commit": "5e38603322cf30b120283a06e796b36dc43c1509",
+  "official_version": "4.2",
+  "official_release_page": "https://modrinth.com/mod/effortless-building/version/YxnBXtLv",
+  "official_jar": "effortlessbuilding-4.2+1.21.1.jar",
+  "official_jar_sha512": "bc1fccb3b2bae54119f4fd32030d88b32bfb362e706d8c75600f7909d15ca5db9b7cbd08e9e7fa71c79275f6b19e4c1a358586fefb24008e6b002ccb482a4a18",
+  "modified_version": "4.2-spherefix.1",
+  "target": "Minecraft 1.21.1 / NeoForge",
+  "license": "LGPL-3.0-only",
+  "modified_gameplay_source": "common/src/main/java/nl/requios/effortlessbuilding/buildmode/buildmodes/Sphere.java"
+}

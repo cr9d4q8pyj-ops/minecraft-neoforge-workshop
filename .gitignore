@@ -1,0 +1,23 @@
+# Development caches and runtime data
+**/.git/
+.gradle/
+.gradle-user-home/
+.tools/
+build/
+run/
+.cache/
+node_modules/
+__pycache__/
+.idea/
+.vscode/
+.DS_Store
+*.log
+*.lck
+*.class
+*.zip
+*.jar
+!**/gradle/wrapper/gradle-wrapper.jar
+.env
+.env.*
+*.db
+*.sqlite*

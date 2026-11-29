@@ -1,0 +1,31 @@
+{
+  "upstream_repository": "https://github.com/Crystaelix/Create-Simurail",
+  "upstream_commit": "369a05004e859de15a59947204e941c0a5c48659",
+  "upstream_version": "0.1.4+mc1.21.1",
+  "release_type": "beta",
+  "release_date": "2026-11-18T07:09:46.872470Z",
+  "release_page": "https://modrinth.com/mod/create-simurail/version/FxqnnYs6",
+  "patch_version": "0.1.4+mc1.21.1-highspeed.1",
+  "modified_sources": [
+    "com/crystaelix/simurail/config/SimurailPhysicsConfig.java",
+    "com/crystaelix/simurail/content/bogey/PhysicsBogeyAxle.java"
+  ],
+  "upstream_files": [
+    {
+      "filename": "simurail-0.1.4+mc1.21.1.jar",
+      "url": "https://cdn.modrinth.com/data/Y1cfijof/versions/FxqnnYs6/simurail-0.1.4%2Bmc1.21.1.jar",
+      "hashes": {
+        "sha512": "d73399ebac64494677b36f13460c190d856ef80ccc440d56a9ba7f6e5d28f568211b9e5d73b4627e246e73ee03e77e40edc5d8a9d9f880d99758e977f918b60e",
+        "sha1": "9b0497ddde4b637274fe7c1717bbf977bbe143a7"
+      }
+    },
+    {
+      "filename": "simurail-0.1.4+mc1.21.1-sources.jar",
+      "url": "https://cdn.modrinth.com/data/Y1cfijof/versions/FxqnnYs6/simurail-0.1.4%2Bmc1.21.1-sources.jar",
+      "hashes": {
+        "sha512": "39edf821626b16aa00e15770a8566157f533b7d690d03220c184a76bc9fc7bfb145c41dd12daab45b47be9d35b86894a7b7a73fa74baf479091cfd8f9b40e0da",
+        "sha1": "eaca2a827b5ed802fc0d21842910106f8c98a9b3"
+      }
+    }
+  ]
+}

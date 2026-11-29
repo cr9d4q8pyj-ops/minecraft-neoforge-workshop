@@ -1,0 +1,35 @@
+{
+  "minecraft": "1.21.1",
+  "compiled_neoforge": "21.1.248",
+  "minimum_neoforge": "21.1.248",
+  "distant_horizons": "3.0.3-b",
+  "foxdream": "0.9.0-r76",
+  "touhou_little_maid": "1.5.3-neoforge+mc1.21.1",
+  "inputs": [
+    {
+      "filename": "DistantHorizons-3.0.3-b-1.21.1-fabric-neoforge.jar",
+      "size": 30113661,
+      "sha256": "daba497eaaefe535f04f2ee6f6be11485d3d5b46676fbf0a792d26e178ef4785",
+      "sha512": "8b39994ee6c5d71b8afacc80c2d13dd92fad10281374392c0049d1b6aebc823d7e137125268dee7383d3ff753eacf708fbe87d773cf0087d7b6057a05cf18ad3"
+    },
+    {
+      "filename": "foxdream-0.9.0-r76.jar",
+      "size": 4228528,
+      "sha256": "41c70a1c795f4a31a7904c382cd977dcceafbd2d3508755f9ab1fd91f95d3df3",
+      "sha512": "32a07328e24acfc87cc97419047bf866d39ef593ea21cf9755ebf35f570d4190e3f8c86b95a78c9c3f5935092b3940c08866e592e058e437ea8af44e40d41869"
+    },
+    {
+      "filename": "touhoulittlemaid-1.5.3-neoforge+mc1.21.1.jar",
+      "size": 24408776,
+      "sha256": "f6db04195820c8508704277ea76d63723804ff236a7b780369ba59ebe5cd9c27",
+      "sha512": "147bc10f5cc7159ee16c4918795155b3e52cf6bab5e09f588ed3fec14f8b47bbc512948bb8fef30346a47feba2692b6dbe20781c6cc1dc1d2c6b9377a9649bbe"
+    }
+  ],
+  "dh_reference": {
+    "repository": "https://gitlab.com/distant-horizons-team/distant-horizons",
+    "tag": "3.0.3b",
+    "commit": "fc516a20d5be05fcd9e18613b3a3ced9dab41a08"
+  },
+  "foxdream_reference": "使用用户整合包中0.9.0-r76原始JAR核对接口与NBT；没有用其他版本替代。",
+  "implementation": "附加补丁；不修改、嵌入或重新分发原模组类与素材。"
+}

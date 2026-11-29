@@ -1,0 +1,717 @@
+[
+  {
+    "path": "mods/architectury-13.0.11-neoforge.jar",
+    "hash_matches": true,
+    "metadata": {
+      "META-INF/neoforge.mods.toml": {
+        "modLoader": "javafml",
+        "loaderVersion": "[1,)",
+        "issueTrackerURL": "https://github.com/shedaniel/architectury/issues",
+        "license": "GNU LGPLv3",
+        "mods": [
+          {
+            "modId": "architectury",
+            "version": "13.0.11",
+            "displayName": "Architectury",
+            "authors": "shedaniel",
+            "description": "A intermediary api aimed to ease developing multiplatform mods.\n",
+            "logoFile": "icon.png",
+            "license": "LGPL-3"
+          }
+        ],
+        "dependencies": {
+          "architectury": [
+            {
+              "modId": "minecraft",
+              "type": "required",
+              "versionRange": "[1.21,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "neoforge",
+              "type": "required",
+              "versionRange": "[21.0.110-beta,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        },
+        "mixins": [
+          {
+            "config": "architectury.mixins.json"
+          },
+          {
+            "config": "architectury-common.mixins.json"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "path": "mods/architectury-13.0.8-neoforge.jar",
+    "hash_matches": true,
+    "metadata": {
+      "META-INF/neoforge.mods.toml": {
+        "modLoader": "javafml",
+        "loaderVersion": "[1,)",
+        "issueTrackerURL": "https://github.com/shedaniel/architectury/issues",
+        "license": "GNU LGPLv3",
+        "mods": [
+          {
+            "modId": "architectury",
+            "version": "13.0.8",
+            "displayName": "Architectury",
+            "authors": "shedaniel",
+            "description": "A intermediary api aimed to ease developing multiplatform mods.\n",
+            "logoFile": "icon.png",
+            "license": "LGPL-3"
+          }
+        ],
+        "dependencies": {
+          "architectury": [
+            {
+              "modId": "minecraft",
+              "type": "required",
+              "versionRange": "[1.21,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "neoforge",
+              "type": "required",
+              "versionRange": "[21.0.110-beta,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        },
+        "mixins": [
+          {
+            "config": "architectury.mixins.json"
+          },
+          {
+            "config": "architectury-common.mixins.json"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "path": "mods/byepregen-1.21.1-1.1.3.3.jar",
+    "hash_matches": true,
+    "metadata": {
+      "META-INF/neoforge.mods.toml": {
+        "modLoader": "javafml",
+        "loaderVersion": "[4,)",
+        "license": "LGPL-3.0",
+        "mods": [
+          {
+            "modId": "byepregen",
+            "version": "1.1.3.3",
+            "displayName": "ByePregen",
+            "authors": "MoePus",
+            "description": ""
+          }
+        ],
+        "mixins": [
+          {
+            "config": "byepregen.mixins.json"
+          }
+        ],
+        "lithium:options": {
+          "mixin.world.chunk_access": false
+        },
+        "dependencies": {
+          "byepregen": [
+            {
+              "modId": "neoforge",
+              "type": "required",
+              "versionRange": "[21.1.232,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "type": "required",
+              "versionRange": "[1.21.1,1.22)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "c2me",
+              "type": "optional",
+              "versionRange": "[0.4.0-alpha.0.116,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "noisiumed",
+              "type": "incompatible",
+              "reason": "Please use ZFastNoise instead",
+              "versionRange": "[0.0.1,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "noisium",
+              "type": "incompatible",
+              "reason": "Please use ZFastNoise instead",
+              "versionRange": "[0.0.1,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "antixray",
+              "type": "incompatible",
+              "reason": "ByePregen dont work with anti-xray mods",
+              "versionRange": "[0.0.1,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        }
+      },
+      "META-INF/jarjar/metadata.json": {
+        "jars": [
+          {
+            "identifier": {
+              "group": "org.mixinlite",
+              "artifact": "mixinlite"
+            },
+            "version": {
+              "range": "[0.2.0,)",
+              "artifactVersion": "0.2.0"
+            },
+            "path": "META-INF/jarjar/mixinlite-0.2.0.jar",
+            "isObfuscated": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "path": "mods/connector-2.0.0-beta.17+1.21.1-full.jar",
+    "hash_matches": true,
+    "metadata": {
+      "META-INF/jarjar/metadata.json": {
+        "jars": [
+          {
+            "identifier": {
+              "group": "org.sinytra.adapter",
+              "artifact": "runtime"
+            },
+            "version": {
+              "range": "[1.0.0+1.21.1,)",
+              "artifactVersion": "1.0.0+1.21.1"
+            },
+            "path": "META-INF/jarjar/runtime-1.0.0+1.21.1.jar",
+            "isObfuscated": false
+          },
+          {
+            "identifier": {
+              "group": "org.sinytra",
+              "artifact": "connector-mod"
+            },
+            "version": {
+              "range": "[2.0.0-beta.17+1.21.1,)",
+              "artifactVersion": "2.0.0-beta.17+1.21.1"
+            },
+            "path": "META-INF/jarjar/org.sinytra.connector-2.0.0-beta.17+1.21.1-mod.jar",
+            "isObfuscated": false
+          }
+        ]
+      }
+    }
+  },
+  {
+    "path": "mods/ends_delight-2.6.1+neoforge.1.21.1.jar",
+    "hash_matches": true,
+    "metadata": {
+      "META-INF/neoforge.mods.toml": {
+        "modLoader": "javafml",
+        "loaderVersion": "[4,)",
+        "license": "MIT License",
+        "mods": [
+          {
+            "modId": "ends_delight",
+            "version": "2.6.1+neoforge.1.21.1",
+            "displayName": "End's Delight",
+            "logoFile": "logo.png",
+            "logoBlur": false,
+            "credits": "GamingeckeSpace, Lobster0228, mpustovoi, PExPE3, Roby1164, SABITRON, tankplanelaserkoala, TheLegendofSaram, unroman and many others!",
+            "authors": "FoggyHillside",
+            "description": "An addon mod for Farmer's Delight based around adding culinary content to the End!"
+          }
+        ],
+        "dependencies": {
+          "ends_delight": [
+            {
+              "modId": "neoforge",
+              "type": "required",
+              "versionRange": "[21.1.219,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "type": "required",
+              "versionRange": "[1.21.1,1.22)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "farmersdelight",
+              "type": "required",
+              "versionRange": "[1.3.1,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "path": "mods/flatbedrock-neoforge-87.0.0.jar",
+    "hash_matches": true,
+    "metadata": {
+      "META-INF/neoforge.mods.toml": {
+        "modLoader": "javafml",
+        "loaderVersion": "[4,)",
+        "issueTrackerURL": "https://github.com/nanite/Flat-Bedrock/issues",
+        "license": "MIT License",
+        "mods": [
+          {
+            "modId": "flatbedrock",
+            "version": "87.0.0",
+            "displayName": "Flat Bedrock",
+            "displayURL": "https://www.curseforge.com/minecraft/mc-mods/flat-bedrock",
+            "description": "This mod changes the vanilia bedrock generator to make flat bedrock in the overworld and nether"
+          }
+        ],
+        "dependencies": {
+          "flatbedrock": [
+            {
+              "modId": "neoforge",
+              "required": true,
+              "versionRange": "[21,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "required": true,
+              "versionRange": "[1.21,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        },
+        "mixins": [
+          {
+            "config": "flatbedrock-common.mixins.json"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "path": "mods/frequency-1.21.1-neoforge-0.2.0.jar",
+    "hash_matches": true,
+    "metadata": {
+      "META-INF/neoforge.mods.toml": {
+        "modLoader": "javafml",
+        "loaderVersion": "[4,)",
+        "license": "Not specified",
+        "mods": [
+          {
+            "modId": "frequency",
+            "version": "0.2.0",
+            "displayName": "Frequency for Create",
+            "displayURL": "https://github.com/MaliceZed",
+            "logoFile": "logo.png",
+            "credits": "Create mod",
+            "authors": "MaZe",
+            "description": "Frequency for Create is a quality-of-life addon for the Create mod that adds a set of symbol items for configuring Redstone Link frequencies.",
+            "enumExtensions": "META-INF/enumextensions.json"
+          }
+        ],
+        "dependencies": {
+          "frequency": [
+            {
+              "modId": "neoforge",
+              "type": "required",
+              "versionRange": "[21.1.190,)",
+              "ordering": "AFTER",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "type": "required",
+              "versionRange": "[1.21.1]",
+              "ordering": "AFTER",
+              "side": "BOTH"
+            },
+            {
+              "modId": "create",
+              "type": "required",
+              "versionRange": "[6.0.0,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        },
+        "dataFixers": [
+          {
+            "dataFixerVersion": 1
+          }
+        ],
+        "mixins": [
+          {
+            "config": "frequency.mixins.json"
+          }
+        ]
+      }
+    }
+  },
+  {
+    "path": "mods/[末影乐事] endersdelight-1.3.1.jar",
+    "hash_matches": true,
+    "metadata": {
+      "META-INF/neoforge.mods.toml": {
+        "modLoader": "javafml",
+        "loaderVersion": "[1,)",
+        "license": "All Rights Reserved",
+        "mods": [
+          {
+            "modId": "endersdelight",
+            "version": "1.3.1",
+            "displayName": "Ender's Delight",
+            "authors": "Axedgaming, Furti Two",
+            "description": "    An addon for Farmer's Delight based around adding culinary content to the end!\n    "
+          }
+        ],
+        "dependencies": {
+          "endersdelight": [
+            {
+              "modId": "neoforge",
+              "type": "required",
+              "versionRange": "[21.1.219,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "type": "required",
+              "versionRange": "[1.21.1]",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "farmersdelight",
+              "type": "required",
+              "versionRange": "1.21.1-1.2.10",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        }
+      }
+    }
+  },
+  {
+    "path": "mods/create-aeronautics-bundled-1.21.1-1.3.2.jar",
+    "hash_matches": true,
+    "metadata": {
+      "META-INF/neoforge.mods.toml": {
+        "modLoader": "lowcodefml",
+        "loaderVersion": "[4,)",
+        "license": "Read attached LICENSE.md",
+        "mods": [
+          {
+            "modId": "aeronautics_bundled",
+            "version": "1.3.2",
+            "displayName": "Create Aeronautics",
+            "logoFile": "aeronautics_bundled.png",
+            "credits": "",
+            "authors": "Simulated Team",
+            "description": "Expands the Create mod with physics-based contraptions, to build anything from cars to planes. This is a bundled JAR that contains Simulated, Aeronautics, and Offroad."
+          }
+        ],
+        "dependencies": {
+          "aeronautics_bundled": [
+            {
+              "modId": "neoforge",
+              "type": "required",
+              "versionRange": "[21.1.228,)",
+              "ordering": "NONE",
+              "side": "BOTH"
+            },
+            {
+              "modId": "minecraft",
+              "type": "required",
+              "versionRange": "[1.21.1]",
+              "ordering": "NONE",
+              "side": "BOTH"
+            }
+          ]
+        }
+      },
+      "META-INF/jarjar/metadata.json": {
+        "jars": [
+          {
+            "identifier": {
+              "group": "dev.eriksonn.aeronautics",
+              "artifact": "aeronautics-neoforge-1.21.1"
+            },
+            "version": {
+              "range": "[1.3.2,)",
+              "artifactVersion": "1.3.2"
+            },
+            "path": "META-INF/jarjar/dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.2.jar",
+            "isObfuscated": false
+          },
+          {
+            "identifier": {
+              "group": "dev.ryanhcode.offroad",
+              "artifact": "offroad-neoforge-1.21.1"
+            },
+            "version": {
+              "range": "[1.3.2,)",
+              "artifactVersion": "1.3.2"
+            },
+            "path": "META-INF/jarjar/dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.3.2.jar",
+            "isObfuscated": false
+          },
+          {
+            "identifier": {
+              "group": "dev.simulated_team.simulated",
+              "artifact": "simulated"
+            },
+            "version": {
+              "range": "[1.3.2,)",
+              "artifactVersion": "1.3.2"
+            },
+            "path": "META-INF/jarjar/dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.2.jar",
+            "isObfuscated": false
+          }
+        ]
+      }
+    },
+    "nested_jars": [
+      {
+        "path": "META-INF/jarjar/dev.eriksonn.aeronautics.aeronautics-neoforge-1.21.1-1.3.2.jar",
+        "metadata": {
+          "modLoader": "javafml",
+          "loaderVersion": "[4,)",
+          "license": "Read attached LICENSE.md",
+          "mods": [
+            {
+              "modId": "aeronautics",
+              "version": "1.3.2",
+              "displayName": "Create Aeronautics",
+              "logoFile": "aeronautics.png",
+              "credits": "",
+              "authors": "Simulated Team",
+              "description": "Enables all manner of flying contraptions with hot air, propellers, and magic floating rocks. Typically included in an aeronautics-bundled JAR."
+            }
+          ],
+          "mixins": [
+            {
+              "config": "aeronautics.mixins.json"
+            },
+            {
+              "config": "aeronautics.neoforge.mixins.json"
+            }
+          ],
+          "dependencies": {
+            "aeronautics": [
+              {
+                "modId": "neoforge",
+                "type": "required",
+                "versionRange": "[21.1.228,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "minecraft",
+                "type": "required",
+                "versionRange": "[1.21.1]",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "create",
+                "type": "required",
+                "versionRange": "[6.0.10,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "sable",
+                "type": "required",
+                "versionRange": "[2.0.0,3.0.0)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "simulated",
+                "type": "required",
+                "versionRange": "[1.3.2,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "jei",
+                "type": "optional",
+                "versionRange": "[19.21.0.247,)",
+                "ordering": "NONE",
+                "side": "CLIENT"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "path": "META-INF/jarjar/dev.ryanhcode.offroad.offroad-neoforge-1.21.1-1.3.2.jar",
+        "metadata": {
+          "modLoader": "javafml",
+          "loaderVersion": "[4,)",
+          "license": "Read attached LICENSE.md",
+          "mods": [
+            {
+              "modId": "offroad",
+              "version": "1.3.2",
+              "displayName": "Create Offroad",
+              "logoFile": "offroad.png",
+              "credits": "",
+              "authors": "Simulated Team",
+              "description": "Adds components to build cars and land vehicles. Typically included in an aeronautics-bundled JAR."
+            }
+          ],
+          "mixins": [
+            {
+              "config": "offroad.mixins.json"
+            },
+            {
+              "config": "offroad.neoforge.mixins.json"
+            }
+          ],
+          "dependencies": {
+            "offroad": [
+              {
+                "modId": "neoforge",
+                "type": "required",
+                "versionRange": "[21.1.228,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "minecraft",
+                "type": "required",
+                "versionRange": "[1.21.1]",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "create",
+                "type": "required",
+                "versionRange": "[6.0.10,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "sable",
+                "type": "required",
+                "versionRange": "[2.0.0,3.0.0)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "simulated",
+                "type": "required",
+                "versionRange": "[1.3.2,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              }
+            ]
+          }
+        }
+      },
+      {
+        "path": "META-INF/jarjar/dev.simulated_team.simulated.simulated-neoforge-1.21.1-1.3.2.jar",
+        "metadata": {
+          "modLoader": "javafml",
+          "loaderVersion": "[4,)",
+          "license": "Read attached LICENSE.md",
+          "mods": [
+            {
+              "modId": "simulated",
+              "version": "1.3.2",
+              "displayName": "Create Simulated",
+              "logoFile": "simulated.png",
+              "credits": "",
+              "authors": "Simulated Team",
+              "description": "Expands Create with physics-based interactive contraptions. Typically included in an aeronautics-bundled JAR."
+            }
+          ],
+          "mixins": [
+            {
+              "config": "simulated.mixins.json"
+            },
+            {
+              "config": "simulated-neoforge.mixins.json"
+            }
+          ],
+          "dependencies": {
+            "simulated": [
+              {
+                "modId": "neoforge",
+                "type": "required",
+                "versionRange": "[21.1.228,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "minecraft",
+                "type": "required",
+                "versionRange": "[1.21.1]",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "create",
+                "type": "required",
+                "versionRange": "[6.0.10,)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "flywheel",
+                "type": "required",
+                "versionRange": "[1.0.6,)",
+                "ordering": "NONE",
+                "side": "CLIENT"
+              },
+              {
+                "modId": "sable",
+                "type": "required",
+                "versionRange": "[2.0.0,3.0.0)",
+                "ordering": "NONE",
+                "side": "BOTH"
+              },
+              {
+                "modId": "jei",
+                "type": "optional",
+                "versionRange": "[19.21.0.247,)",
+                "ordering": "NONE",
+                "side": "CLIENT"
+              }
+            ]
+          }
+        }
+      }
+    ]
+  }
+]

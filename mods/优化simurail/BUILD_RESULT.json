@@ -1,0 +1,12 @@
+{
+  "artifact": "simurail-0.1.4+mc1.21.1-highspeed.1.jar",
+  "sha256": "6e950c605ea266fa8f719eb1c18501d05d56cc02daf2bf0dc3408fd3cf0245b0",
+  "size": 1324165,
+  "upstream_files_preserved_byte_for_byte": 596,
+  "recompiled_classes": [
+    "com/crystaelix/simurail/config/SimurailPhysicsConfig$Comments.class",
+    "com/crystaelix/simurail/config/SimurailPhysicsConfig.class",
+    "com/crystaelix/simurail/content/bogey/PhysicsBogeyAxle.class"
+  ],
+  "validation": "Java 21 compilation and JAR content verification passed; gameplay testing pending"
+}

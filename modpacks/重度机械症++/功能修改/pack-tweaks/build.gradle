@@ -1,0 +1,48 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+group = 'com.vicoleagues.mechanomania'
+version = '1.0.0'
+base.archivesName = 'mechanomania-tweaks-neoforge-1.21.1'
+java {
+    toolchain.languageVersion = JavaLanguageVersion.of(21)
+    withSourcesJar()
+}
+neoForge { version = '21.1.248' }
+dependencies {
+    compileOnly files('../原版/DistantHorizons-3.0.3-b-1.21.1-fabric-neoforge.jar')
+    compileOnly files('../原版/touhoulittlemaid-1.5.3-neoforge+mc1.21.1.jar')
+}
+sourceSets {
+    regression {
+        java.srcDir 'src/regression/java'
+        compileClasspath += sourceSets.main.output + sourceSets.main.compileClasspath
+        runtimeClasspath += sourceSets.main.output + sourceSets.main.runtimeClasspath
+    }
+}
+tasks.register('regressionTest', JavaExec) {
+    dependsOn tasks.named('regressionClasses')
+    classpath = sourceSets.regression.runtimeClasspath
+    mainClass = 'com.vicoleagues.mechanomania.RegressionMain'
+    workingDir = layout.buildDirectory.dir('regression').get().asFile
+    doFirst { workingDir.mkdirs() }
+    args file('../原版/DistantHorizons-3.0.3-b-1.21.1-fabric-neoforge.jar'),
+        file('../原版/touhoulittlemaid-1.5.3-neoforge+mc1.21.1.jar'),
+        file('../原版/foxdream-0.9.0-r76.jar')
+}
+tasks.named('check') { dependsOn tasks.named('regressionTest') }
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+    // All mixins use Mojmap or non-Minecraft method names on NeoForge 1.21.1.
+    options.compilerArgs.add('-proc:none')
+}
+tasks.withType(Jar).configureEach {
+    includeEmptyDirs = false
+    manifest.attributes('Implementation-Version': project.version,
+        'Target-Minecraft': '1.21.1', 'Target-NeoForge': '21.1.248',
+        'Target-Distant-Horizons': '3.0.3-b', 'Target-Foxdream': '0.9.0-r76',
+        'Target-Touhou-Little-Maid': '1.5.3-neoforge+mc1.21.1')
+}

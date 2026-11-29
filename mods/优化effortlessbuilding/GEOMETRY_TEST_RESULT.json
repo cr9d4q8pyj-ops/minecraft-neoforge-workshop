@@ -1,0 +1,12 @@
+{
+  "official_4.2": {
+    "exit_code": 1,
+    "stdout": "",
+    "stderr": "SLF4J(W): Class path contains multiple SLF4J providers.\nSLF4J(W): Found provider [org.slf4j.simple.SimpleServiceProvider@6a38e57f]\nSLF4J(W): Found provider [org.apache.logging.slf4j.SLF4JServiceProvider@5577140b]\nSLF4J(W): See https://www.slf4j.org/codes.html#multiple_bindings for an explanation.\nSLF4J(I): Actual provider is of type [org.slf4j.simple.SimpleServiceProvider@6a38e57f]\nException in thread \"main\" java.lang.AssertionError: XZ radius symmetry: 9.056673 vs 6.0\n\tat SphereGeometryRegression.require(SphereGeometryRegression.java:12)\n\tat SphereGeometryRegression.main(SphereGeometryRegression.java:36)"
+  },
+  "spherefix_1": {
+    "exit_code": 0,
+    "stdout": "PASS: 15325 assertions; solid=2905, hollow=842",
+    "stderr": "SLF4J(W): Class path contains multiple SLF4J providers.\nSLF4J(W): Found provider [org.slf4j.simple.SimpleServiceProvider@532760d8]\nSLF4J(W): Found provider [org.apache.logging.slf4j.SLF4JServiceProvider@57fa26b7]\nSLF4J(W): See https://www.slf4j.org/codes.html#multiple_bindings for an explanation.\nSLF4J(I): Actual provider is of type [org.slf4j.simple.SimpleServiceProvider@532760d8]"
+  }
+}

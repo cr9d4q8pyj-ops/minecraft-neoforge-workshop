@@ -1,0 +1,50 @@
+{
+	"required": true,
+	"package": "com.crystaelix.simurail.mixin",
+	"compatibilityLevel": "JAVA_21",
+	"mixinextras": {
+		"minVersion": "0.5.0"
+	},
+	"plugin": "com.crystaelix.simurail.mixin.SimurailMixinPlugin",
+	"mixins": [
+		"BogeyStyleAccessor",
+		"PhysicsStaffDragSessionAccessor",
+		"PhysicsStaffServerHandlerAccessor",
+
+		"BezierConnectionMixin",
+		"CanFallAtleastHelperMixin",
+		"CollisionGetterMixin",
+		"CTrainsMixin",
+		"GlobalRailwayManagerMixin",
+		"ObservedTrainNameSourceMixin",
+		"SignalEdgeGroupMixin",
+		"SignalPropagatorMixin",
+		"SubLevelEntityCollisionMixin",
+		"TrackBlockMixin",
+		"TrackBlockEntityMixin",
+		"TrackGraphMixin",
+		"TrackObserverMixin",
+		"TravellingPointMixin",
+
+		"compat.copycats.SimurailCopycatBlockMixin",
+		"compat.electroenergetics.AutomaticCouplerBlockMixin",
+		"compat.electroenergetics.PhysicsBogeyBlockMixin",
+		"compat.ip_aeronautics.IPStraddleSessionAccessor",
+		"compat.ip_aeronautics.IPStraddleSessionsMixin",
+		"compat.offroad.BoreheadBearingBlockEntityMixin",
+		"compat.railways.TrackBufferBlockMixin",
+		"compat.railways_copycats.CopycatHeadstockBlockMixin",
+		"compat.railx.BezierConnectionCompatMixin"
+	],
+	"client": [
+		"DefaultPonderSceneRegistrationHelperMixin",
+		"GenericPonderSceneRegistrationHelperMixin",
+		"TrackTargetingClientMixin",
+
+		"compat.ip_aeronautics.ConnectionRendererMixin",
+		"compat.ip_aeronautics.ConnectionVisualMixin"
+	],
+	"injectors": {
+		"defaultRequire": 1
+	}
+}

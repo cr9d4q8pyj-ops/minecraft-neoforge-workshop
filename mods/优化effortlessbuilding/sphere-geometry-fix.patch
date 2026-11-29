@@ -1,0 +1,51 @@
+diff --git a/common/src/main/java/nl/requios/effortlessbuilding/buildmode/buildmodes/Sphere.java b/common/src/main/java/nl/requios/effortlessbuilding/buildmode/buildmodes/Sphere.java
+index 1150c94..fd34522 100644
+--- a/common/src/main/java/nl/requios/effortlessbuilding/buildmode/buildmodes/Sphere.java
++++ b/common/src/main/java/nl/requios/effortlessbuilding/buildmode/buildmodes/Sphere.java
+@@ -80,12 +80,28 @@ public class Sphere extends ThreeClicksBuildMode {
+ 	}
+ 
+ 	public static float calculateSpheroidRadius(float centerX, float centerY, float centerZ, float radiusX, float radiusY, float radiusZ, int x, int y, int z) {
+-		//Twice ellipse radius
+-		float radiusXZ = Circle.calculateEllipseRadius(centerX, centerZ, radiusX, radiusZ, x, z);
+-
+-		//TODO project x to plane
++		// Intersect the ray from the center with the 3D ellipsoid. Applying two
++		// planar ellipse formulas loses the Z component in the vertical projection.
++		double dx = (double) x - centerX;
++		double dy = (double) y - centerY;
++		double dz = (double) z - centerZ;
++		double distanceSquared = dx * dx + dy * dy + dz * dz;
++		if (distanceSquared == 0.0) {
++			// The center has no ray direction. Use the shortest radius so hollow
++			// spheres keep their empty interior; a point selection still has radius 0.
++			return Math.min(Math.abs(radiusX), Math.min(Math.abs(radiusY), Math.abs(radiusZ)));
++		}
++		double normalizedDistanceSquared = normalizedAxisDistance(dx, radiusX)
++				+ normalizedAxisDistance(dy, radiusY)
++				+ normalizedAxisDistance(dz, radiusZ);
++		return (float) Math.sqrt(distanceSquared / normalizedDistanceSquared);
++	}
+ 
+-		return Circle.calculateEllipseRadius(centerX, centerY, radiusXZ, radiusY, x, y);
++	private static double normalizedAxisDistance(double delta, double radius) {
++		// A collapsed axis constrains points to its center plane without 0 / 0.
++		if (radius == 0.0) return delta == 0.0 ? 0.0 : Double.POSITIVE_INFINITY;
++		double normalized = delta / radius;
++		return normalized * normalized;
+ 	}
+ 
+ 	@Override
+diff --git a/gradle.properties b/gradle.properties
+index 4d44161..4d6ad6a 100644
+--- a/gradle.properties
++++ b/gradle.properties
+@@ -2,7 +2,7 @@
+ # Every field you add must be added to the root build.gradle expandProps map.
+ 
+ # Project
+-version=4.2
++version=4.2-spherefix.1
+ group=nl.requios.effortlessbuilding
+ java_version=21
+ 

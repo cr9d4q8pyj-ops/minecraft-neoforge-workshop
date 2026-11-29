@@ -1,0 +1,14 @@
+{
+	"type": "minecraft:crafting_shaped",
+	"result": {
+		"count": 1,
+		"id": "simurail:connector"
+	},
+	"pattern": [
+		"SCS"
+	],
+	"key": {
+		"S": {"tag": "c:plates/obsidian"},
+		"C": {"item": "create:minecart_coupling"}
+	}
+}

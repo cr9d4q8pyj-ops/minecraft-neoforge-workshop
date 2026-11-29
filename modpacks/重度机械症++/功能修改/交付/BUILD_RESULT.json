@@ -1,0 +1,23 @@
+{
+  "artifact": "mechanomania-tweaks-neoforge-1.21.1-1.0.0.jar",
+  "bytes": 16991,
+  "sha256": "a41112604488902f3886d1f29a0bc31d1ccd69bb359801ea63bcfa8995343fb9",
+  "targets": {
+    "minecraft": "1.21.1",
+    "compiled_neoforge": "21.1.248",
+    "minimum_neoforge": "21.1.248",
+    "distant_horizons": "3.0.3-b",
+    "foxdream": "0.9.0-r76",
+    "touhou_little_maid": "1.5.3-neoforge+mc1.21.1"
+  },
+  "validation": {
+    "build": "PASS",
+    "regression_assertions": 620,
+    "regression": "PASS",
+    "original_foxdream_deserialization": "PASS",
+    "original_foxdream_meal_notices": "PASS",
+    "dh_mixin_target_abi": "PASS",
+    "actual_multiplayer_game_launch": "NOT_RUN"
+  },
+  "delivery": "附加补丁，所有玩家安装；三个原模组保留；未修改整合包其他内容。"
+}

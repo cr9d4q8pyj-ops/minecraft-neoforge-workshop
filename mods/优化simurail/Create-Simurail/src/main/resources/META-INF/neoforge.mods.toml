@@ -1,0 +1,44 @@
+modLoader = "javafml"
+loaderVersion = "[2,)"
+license = "MIT"
+issueTrackerURL = "https://github.com/Crystaelix/Create-Simurail/issues"
+
+[[mods]]
+	modId = "simurail"
+	version = "0@VERSION@"
+	displayName = "Create Simurail"
+	description = "An experimental train mod."
+	logoFile = "simurail.logo.png"
+	authors = "TheLMiffy1111"
+	credits = "neylz, codeuriii"
+	displayURL = "https://www.curseforge.com/minecraft/mc-mods/create-simurail"
+
+[[mixins]]
+	config = "simurail.mixins.json"
+
+[[dependencies.simurail]]
+	modId = "minecraft"
+	versionRange = "[1.21,1.21.2)"
+	type = "required"
+
+[[dependencies.simurail]]
+	modId = "sable"
+	versionRange = "[2,)"
+	type = "required"
+
+[[dependencies.simurail]]
+	modId = "simulated"
+	versionRange = "[1,)"
+	type = "required"
+
+[[dependencies.simurail]]
+	modId = "pocket"
+	type = "optional"
+	reason = "Versions of Create Pocket Sized before 0.19.2 do not work properly with Create Simurail."
+	versionRange = "[0.19.2,)"
+
+[[dependencies.simurail]]
+	modId = "ip_aeronautics"
+	type = "optional"
+	reason = "Create Simurail requires Immersive Portals: Aeronautics 2.8.0+."
+	versionRange = "[2.8.0,)"

@@ -1,0 +1,9 @@
+{
+  "artifact": "effortlessbuilding-neoforge-1.21.1-4.2-spherefix.1.jar",
+  "sha256": "3db50dc47a52e5803760a161dd60f9ccf52a1e098bd6e59184c0bc2e1b17ddb9",
+  "size": 966450,
+  "original_entries_preserved_byte_for_byte": 316,
+  "rebuilt_class": "neoforge/nl/requios/effortlessbuilding/buildmode/buildmodes/Sphere.class",
+  "removed_loader_descriptor": "fabric.mod.json (NeoForge-only artifact)",
+  "validation": "Java 21 compilation, 15325 geometry assertions and JAR content checks passed; in-game visual check pending"
+}

@@ -1,0 +1,82 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+
+version = '0.1.4+mc1.21.1-highspeed.1'
+group = 'com.crystaelix.simurail'
+base.archivesName = 'simurail'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge { version = '21.1.267' }
+
+repositories {
+    mavenCentral()
+    maven { url = 'https://maven.createmod.net/' }
+    maven { url = 'https://maven.ryanhcode.dev/releases/' }
+}
+
+// Recompile only the two edited GitHub sources against the official 0.1.4 binary.
+// Remaining classes and resources are carried over unchanged from the verified release.
+def upstreamJar = file('../simurail-0.1.4+mc1.21.1.jar')
+dependencies {
+    compileOnly files(upstreamJar)
+    if (file('libs/create-1.21.1-6.0.10.jar').exists()) {
+        compileOnly files('libs/create-1.21.1-6.0.10.jar')
+        compileOnly fileTree('libs/create-bundled') { include '*.jar' }
+    } else {
+        compileOnly('com.simibubi.create:create-1.21.1:6.0.10-280:slim') { transitive = false }
+    }
+    compileOnly('net.createmod.ponder:ponder-neoforge:1.0.82+mc1.21.1') { transitive = false }
+    compileOnly('dev.ryanhcode.sable-companion:sable-companion-common-1.21.1:1.6.0') { transitive = false }
+    compileOnly('dev.ryanhcode.sable:sable-neoforge-1.21.1:2.0.6') { transitive = false }
+    compileOnly('dev.simulated_team.simulated:simulated-neoforge-1.21.1:1.3.1') { transitive = false }
+}
+
+sourceSets.main.java {
+    setSrcDirs(['../Create-Simurail/src/main/java'])
+    include 'com/crystaelix/simurail/config/SimurailPhysicsConfig.java'
+    include 'com/crystaelix/simurail/content/bogey/PhysicsBogeyAxle.java'
+}
+
+def metadata = tasks.register('patchMetadata') {
+    inputs.file upstreamJar
+    inputs.property 'patchVersion', project.version.toString()
+    def outputDir = layout.buildDirectory.dir('generated/patchMetadata')
+    outputs.dir outputDir
+    def patchedVersion = project.version.toString()
+    doLast {
+        def dest = outputDir.get().file('META-INF/neoforge.mods.toml').asFile
+        dest.parentFile.mkdirs()
+        def text = new java.util.zip.ZipFile(upstreamJar).withCloseable { zip ->
+            zip.getInputStream(zip.getEntry('META-INF/neoforge.mods.toml')).withCloseable { it.getText('UTF-8') }
+        }
+        dest.setText(text.replace('version = "0.1.4+mc1.21.1"', 'version = "' + patchedVersion + '"'), 'UTF-8')
+    }
+}
+sourceSets.main.resources.srcDir metadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8'
+    options.release = 21
+}
+
+tasks.named('jar', Jar) {
+    inputs.file upstreamJar
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    includeEmptyDirs = false
+    from(zipTree(upstreamJar)) {
+        exclude 'com/crystaelix/simurail/config/SimurailPhysicsConfig.class'
+        exclude 'com/crystaelix/simurail/config/SimurailPhysicsConfig$*.class'
+        exclude 'com/crystaelix/simurail/content/bogey/PhysicsBogeyAxle.class'
+        exclude 'com/crystaelix/simurail/content/bogey/PhysicsBogeyAxle$*.class'
+        exclude 'META-INF/neoforge.mods.toml', 'META-INF/MANIFEST.MF'
+        exclude 'META-INF/*.SF', 'META-INF/*.RSA', 'META-INF/*.DSA'
+    }
+    from('../Create-Simurail/LICENSE') { into 'META-INF'; rename { 'LICENSE.simurail.txt' } }
+    manifest.attributes(
+        'Implementation-Title': 'simurail',
+        'Implementation-Version': project.version,
+        'Implementation-Vendor': 'TheLMiffy1111; local highspeed patch',
+        'Upstream-Commit': '369a05004e859de15a59947204e941c0a5c48659'
+    )
+}

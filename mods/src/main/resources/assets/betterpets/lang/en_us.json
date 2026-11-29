@@ -1,0 +1,15 @@
+{
+  "key.betterpets.menu": "Open Pet Commands",
+  "key.categories.betterpets": "Better Pets",
+  "gui.betterpets.title": "Pet Commands",
+  "gui.betterpets.health": "Health: %s / %s",
+  "gui.betterpets.waiting": "Order: Stay",
+  "gui.betterpets.following": "Order: Follow",
+  "gui.betterpets.no_commands": "No commands available",
+  "command.betterpets.pet": "Pet",
+  "command.betterpets.follow": "Follow Owner",
+  "command.betterpets.stay": "Stay Here",
+  "command.betterpets.stop_attack": "Stop Chasing and Stay",
+  "command.betterpets.remove_carpet": "Remove Carpet",
+  "message.betterpets.command_failed": "Pet command failed. Check the server log."
+}

@@ -1,0 +1,237 @@
+mods/AlwaysEat-neoforge-1.0.0.jar
+mods/ApothicAttributes-1.21.1-2.9.1.jar
+mods/BetterAdvancements-NeoForge-1.21.1-0.4.3.21.jar
+mods/BrewinAndChewin-neoforge-4.5.0+1.21.1.jar
+mods/Chunky-NeoForge-1.4.23.jar
+mods/ConfiguredDefaults-v21.1.3-1.21.1-NeoForge.jar
+mods/Controlling-neoforge-1.21.1-19.0.5.jar
+mods/CreateDragonsPlus-1.11.9.jar
+mods/CreateFastSchematicCannon-1.4.1-neoforge-1.21.1.jar
+mods/DistantHorizons-3.0.3-b-1.21.1-fabric-neoforge.jar
+mods/FarmersDelight-1.21.1-1.3.4.jar
+mods/HopoBetterRuinedPortals-[1.21.1-1.21.3]-1.4.4b.jar
+mods/ImmediatelyFast-NeoForge-1.6.11+1.21.1.jar
+mods/Jade-1.21.1-NeoForge-15.10.6.jar
+mods/JadeAddons-1.21.1-NeoForge-6.1.0.jar
+mods/JustEnoughProfessions-neoforge-1.21.1-4.0.5.jar
+mods/MaidUseHandCrank_1.6.2-neoforge_21.1.219-1.21.1.jar
+mods/MouseTweaks-neoforge-mc1.21-2.26.1.jar
+mods/MyNethersDelight-1.21.1-1.10.4.1.jar
+mods/NaturesCompass-1.21.1-3.4.0-neoforge.jar
+mods/Patchouli-1.21.1-93-NEOFORGE.jar
+mods/Placebo-1.21.1-9.9.3.jar
+mods/Retraining-neoforge-1.21-2.0.0.jar
+mods/SSRD-1.8.8-1.21.1(1).jar
+mods/Searchables-neoforge-1.21.1-1.0.2.jar
+mods/SimpleBackups-1.21-4.0.21.jar
+mods/StructureCompass-1.21.1-4.2.1.jar
+mods/UsefulSlime-neoforge-1.21-1.12.1.jar
+mods/Zeta-1.1-40.jar
+mods/[史诗地形兼容版] epic-terrain_compatible-1.0.3.jar
+mods/[夸克] Quark-4.1-482.jar
+mods/[扩充乐事] expandeddelight-0.1.4.jar
+mods/[探险者指南针] ExplorersCompass-1.21.1-3.0.3-neoforge.jar
+mods/[是，史蒂夫模型] ysm-2.6.5-neoforge+mc1.21.1-release.jar
+mods/[末地乐事] ends_delight-2.6.1+neoforge.1.21.1.jar
+mods/[末影乐事] endersdelight-1.3.1.jar
+mods/[机械动力：交错电网] powergrid-mc1.21.1-0.6.2.jar
+mods/[机械动力：光学] create_optical-0.4.2.jar
+mods/[机械动力：末影传输] createendertransmission-2.1.1-1.21.1.jar
+mods/[机械动力：铁路导航] createrailwaysnavigator-neoforge-1.21.1-beta-0.10.0-C6.jar
+mods/[森罗物语：下界] kaleidoscope_nether-1.1.4-neoforge+mc1.21.1.jar
+mods/[森罗物语：兼容] kaleidoscope_compat-2.9.7-neoforge+mc1.21.1-Patch.2.jar
+mods/[森罗物语：厨房] kaleidoscopecookery-1.6.0-neoforge+mc1.21.1.jar
+mods/[森罗物语：次元酒窖] kaleidoscope_dim_wine-1.5.8-mc1.21.1-neoforge.jar
+mods/[森罗物语：酒馆] kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar
+mods/[永恒枪械工坊：零] tacz-neoforge-1.21.1-1.2.0.jar
+mods/[灾变] L_Ender's Cataclysm 1.21.1-3.33.jar
+mods/[生活调味料：酒狐萝贝] solmaid-1.0.1(1).jar
+mods/[自定义局域网联机] lanserverproperties-1.13.2-neoforge.jar
+mods/[输入法冲突修复] IMBlocker-5.6.2.1-neoforge+1.20.6-1.21.8.jar
+mods/[锦致装饰] supplementaries-1.21.1-4.0.2-neoforge.jar
+mods/[附魔灌注台] EnchantingInfuser-v21.1.4-1.21.1-NeoForge(1).jar
+mods/aero_addition-1.0.2.jar
+mods/aeroworks-1.5.0.jar
+mods/alloy_smelter-neoforge-1.21.1-1.1.2.jar
+mods/appleskin-neoforge-mc1.21-3.0.9.jar
+mods/architectury-13.0.11-neoforge.jar
+mods/architectury-13.0.8-neoforge.jar
+mods/athena-neoforge-1.21.1-4.0.6.jar
+mods/atlas_api-1.21.1-1.2.0.jar
+mods/attributefix-neoforge-1.21.1-21.1.3.jar
+mods/azimuth-1.4.10.jar
+mods/balm-neoforge-1.21.1-21.0.56.jar
+mods/barbequesdelight-1.3.0.jar
+mods/biomespy-neoforge-1.21.1-1.3.3.jar
+mods/bits_n_bobs-2.3.5.jar
+mods/bookshelf-neoforge-1.21.1-21.1.81.jar
+mods/byepregen-1.21.1-1.1.3.3.jar
+mods/c2me-neoforge-mc1.21.1-0.4.0-alpha.0.123.jar
+mods/carryon-neoforge-1.21.1-2.2.2.11.jar
+mods/cc-tweaked-1.21.1-forge-1.118.0.jar
+mods/cc_sable-neoforge-1.3.4.jar
+mods/chefsdelight-1.0.6.jar
+mods/clientsort-neoforge-3.89.2+1.21.1.jar
+mods/cloth-config-15.0.140-neoforge.jar
+mods/colorfulhearts-neoforge-1.21.1-10.5.9.jar
+mods/colorwheel-neoforge-1.3.0+mc1.21.1.jar
+mods/colorwheel_patcher-neoforge-1.0.5+mc1.21.1.jar
+mods/configured-neoforge-1.21.1-2.6.3.jar
+mods/connector-2.0.0-beta.17+1.21.1-full.jar
+mods/constructionwand-kots-1.21.1-2.16.12.jar
+mods/copycats-3.0.9+mc.1.21.1-neoforge.jar
+mods/cratedelight-26.07.01-1.21-neoforge.jar
+mods/create-1.21.1-6.0.10.jar
+mods/create-aeronautics-bundled-1.21.1-1.3.2.jar
+mods/create-central-kitchen-2.6.2b.jar
+mods/create-enchantment-industry-2.4.2.jar
+mods/create-integrated-farming-1.4.3.jar
+mods/create_aeronautics_toolgun-0.3.6.jar
+mods/create_aeronautics_transmission_linkage-0.2.8.jar
+mods/create_compressed-2.2.0-neoforge-1.21.1.jar
+mods/create_connected-1.3.3-mc1.21.1.jar
+mods/create_easy_structures-0.2a-neoforge-1.21.1.jar
+mods/create_ez_stock_ticker-1.0.4.jar
+mods/create_flight_control-neoforge-0.6.2.jar
+mods/create_hypertube-0.6.0-NEOFORGE.jar
+mods/create_mechanical_spawner-1.21.1-1.3.1-6.0.10.jar
+mods/create_pattern_schematics-2.0.10.jar
+mods/create_power_loader-2.0.5-mc1.21.1.jar
+mods/create_radar-0.4.9.4-1.21.1.jar
+mods/create_tweaked_controllers-1.21.1-1.2.7.jar
+mods/createadditionallogistics-1.21.1-1.4.5.jar
+mods/createbetterfps-1.21.1-1.1.5.jar
+mods/createbigcannons-5.11.7+mc.1.21.1.jar
+mods/createcobblestone-1.5.0+neoforge-1.21.1-153.jar
+mods/createdeco-2.1.3.jar
+mods/createdieselgenerators-1.21.1-1.3.15.jar
+mods/createefficientvisuals-1.21.1-0.2.0.jar
+mods/creategearsandtavern-1.1.9-1.21.1.jar
+mods/createimp-1.4.2.jar
+mods/createliquidfuel-3.0.0-1.21.1.jar
+mods/createoreexcavation-1.21-1.6.8.jar
+mods/createphantom-1.0.2.jar
+mods/createprism-1.2.4.jar
+mods/createpropulsion-1.1.5.jar
+mods/createrailgrinding-1.2.2.jar
+mods/createredstonelinkgui-1.21.1-1.3.0.jar
+mods/createultimine-1.21.1-neoforge-1.3.2.jar
+mods/curios-neoforge-9.5.1+1.21.1.jar
+mods/deployer-0.1.3.jar
+mods/disconnect-packet-fix-neoforge-2.0.1.jar
+mods/display_case-neoforge-1.21.1-1.2.jar
+mods/displaydelight-1.7.0.jar
+mods/do_a_barrel_roll-neoforge-3.7.3+1.21.jar
+mods/dragonlib-3.0.29+mc1.21.1-neoforge.jar
+mods/drivebysable-r2.0.3.jar
+mods/efficient_hashing-neoforge-1.0.0+1.21.1-mod.jar
+mods/electroenergetics-1.21.1-1.1.4.jar
+mods/enchdesc-neoforge-1.21.1-21.1.9.jar
+mods/ends_delight-2.6.1+neoforge.1.21.1.jar
+mods/epic-structures-villages-2.0.0.jar
+mods/escalated-1.3.2-mc.1.21.1.jar
+mods/exposure-neoforge-1.21.1-1.9.19.jar
+mods/extra_gauges-2.1.3.jar
+mods/fastleafdecay-35.jar
+mods/fastrecipesearch-1.21.1-26.2-neoforge.jar
+mods/fasttag-1.21.1-26.1-neoforge.jar
+mods/ferritecore-7.0.3-neoforge.jar
+mods/flatbedrock-neoforge-87.0.0.jar
+mods/flerovium-neoforge-1.21.1-1.2.0-all.jar
+mods/fluidlogistics-1.3.1-mc1.21.1.jar
+mods/forgified-fabric-api-0.116.15+2.3.5+1.21.1.jar
+mods/framework-neoforge-1.21.1-0.13.11.jar
+mods/frequency-1.21.1-neoforge-0.2.0.jar
+mods/ftb-library-neoforge-2101.1.32.jar
+mods/ftb-quests-neoforge-2101.1.26.jar
+mods/ftb-teams-neoforge-2101.1.10.jar
+mods/ftb-ultimine-neoforge-2101.1.14.jar
+mods/ftb-xmod-compat-neoforge-21.1.8.jar
+mods/fxntstorage-1.3.4+mc-1.21.1-neoforge.jar
+mods/fzzy_config-0.7.6+1.21+neoforge.jar
+mods/geckolib-neoforge-1.21.1-4.9.3.jar
+mods/hephaestus-neoforge-1.21.1-1.0.12.jar
+mods/hephaestus_tools-neoforge-1.21.1-1.0.3.jar
+mods/horseman-neoforge-1.21.1-1.5.9.jar
+mods/iris-neoforge-1.8.14-beta.1+mc1.21.1.jar
+mods/irons_jewelry-1.21.1-1.6.0.jar
+mods/jecharacters-1.21.1-neoforge-4.5.30.jar
+mods/jei-1.21.1-neoforge-19.57.0.451.jar
+mods/kaleidoscope_compat-2.9.7-neoforge+mc1.21.1-Patch.2.jar
+mods/kaleidoscopecookery-1.6.0-neoforge+mc1.21.1.jar
+mods/kaleidoscopedoll-1.4.2-neoforge+mc1.21.1.jar
+mods/kaleidoscopetavern-1.2.0-neoforge+mc1.21.1.jar
+mods/kotlinforforge-5.12.0-all.jar
+mods/krypton_fnp-neoforge-1.21.1-0.2.28.1-1.21.1.jar
+mods/kubejs-neoforge-2101.7.2-build.368.jar
+mods/kubejstweaks-1.0.6.jar
+mods/l2library-3.0.7.jar
+mods/lakefeaturefix-neoforge-1.21.1-21.0.0.jar
+mods/ldlib2-neoforge-1.21.1-2.2.24-all.jar
+mods/lionfishapi-3.1.jar
+mods/lithium-neoforge-0.15.4+mc1.21.1.jar
+mods/lmft-1.1.1+1.21.9-neoforge.jar
+mods/lootjs-neoforge-1.21.1-3.7.0.jar
+mods/lootr-neoforge-1.21.1-1.11.37.121.jar
+mods/maidsoulkitchen-1.21.1-beta-v0.1.4.jar
+mods/maxhealthfix-neoforge-1.21.1-21.1.4.jar
+mods/mechanicals-1.21.1-1.1.4.jar
+mods/medieval_buildings_end_edition-1.21.1-1.0.4-neoforge.jar
+mods/mezz_config-1.21.1-neoforge-0.6.8-standalone.jar
+mods/modernfix-neoforge-5.27.26+mc1.21.1.jar
+mods/modulargolems-3.1.43.jar
+mods/moonlight-1.21.1-3.8.3-neoforge.jar
+mods/netmusic-1.5.2-neoforge+mc1.21.1.jar
+mods/packetfixer-3.3.1-1.20.5-1.21.X-merged.jar
+mods/polymorph-neoforge-1.1.0+1.21.1.jar
+mods/powerful_dummy-21-0.0.10.jar
+mods/prickle-neoforge-1.21.1-21.1.11.jar
+mods/puzzleslib-v21.1.66-mc1.21.1+neoforge(1).jar
+mods/railways-0.2.1+neoforge-mc1.21.1.jar
+mods/reddensstonelantern-1.0.4-neoforge-1.21.1.jar
+mods/resourcefulconfig-neoforge-1.21-3.0.11.jar
+mods/resourcefullib-neoforge-1.21-3.0.12.jar
+mods/rhino-2101.2.7-build.85.jar
+mods/ritchiesprojectilelib-2.1.2-mc.1.21.1-neoforge.jar
+mods/sable-neoforge-1.21.1-2.0.6.jar
+mods/sable-photomancy-1.0.1.jar
+mods/serverwarashi-1.21.1-2.1.1.5.jar
+mods/showcaseitem-1.21.1-1.1.0.jar
+mods/simpletomb-1.21.1-1.4.4.jar
+mods/simulated_gauges-1.1.0.jar
+mods/simulatedcoasters-0.1.5.jar
+mods/smart_bounds-1.0.0.jar
+mods/smrb-1.0.0.jar
+mods/smsn-neoforge-1.4.3-1.21.1.jar
+mods/sodium-neoforge-0.8.13+mc1.21.1.jar
+mods/sootychimneys-neoforge-1.3.5.jar
+mods/spark-1.10.124-neoforge.jar
+mods/structure_layout_optimizer-neoforge-1.0.12.jar
+mods/struts-1.3.1.jar
+mods/takesapillage-neoforge-1.0.13+mc1.21.1.jar
+mods/torchmaster-neoforge-1.21.1-21.1.9.jar
+mods/touhoulittlemaid-1.5.3-neoforge+mc1.21.1.jar
+mods/tracks_plus-1.0.6b7.jar
+mods/tradeworks-1.0.7.jar
+mods/trading_floor-3.0.16.jar
+mods/wwoo-2.3.4.jar
+mods/xaerominimap-neoforge-1.21.1-26.6.0.jar
+mods/xaeroworldmap-neoforge-1.21.1-1.47.0.jar
+mods/yet_another_config_lib_v3-3.8.2+1.21.1-neoforge.jar
+mods/yuushya-1.21.0-neoforge-2.2.3.jar
+mods/zfastnoise-1.0.13+1.21.1+neoforge.jar
+overrides/mods/abbm-禁止转载-Do-Not-Redistribute-1.1.0.jar
+overrides/mods/c6c-lite-1.0.0.0-all.jar
+overrides/mods/effortlessbuilding-neoforge-1.21.1-4.2-spherefix.1.jar
+overrides/mods/foxdream-0.9.0-r76.jar
+overrides/mods/hotbath-1.21.1-3.0.1.jar
+overrides/mods/simurail-0.1.4+mc1.21.1-highspeed.1.jar
+overrides/mods/vanillin-neoforge-1.21.1-1.1.3-local.jar
+resourcepacks/Better Create Glass Pipes.zip
+resourcepacks/LegacyCopperContinued-1.2.zip
+resourcepacks/Old Copper Stuffs v1.8 For 1.21.1.zip
+shaderpacks/Bliss_v2.1.2_(Chocapic13_Shaders_edit).zip
+shaderpacks/ComplementaryUnbound_r5.9.3.zip
+shaderpacks/photon_v1.3a.zip
+shaderpacks/§r§lAstra§4§lLex§r§l_By_LexBoosT_§4§lV93.0§r§l.zip
+shaderpacks/夜视FullBright2 v2.0.zip

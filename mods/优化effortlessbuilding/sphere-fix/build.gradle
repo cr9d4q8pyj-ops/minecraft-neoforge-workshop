@@ -1,0 +1,75 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+}
+version = '4.2-spherefix.1'
+group = 'nl.requios.effortlessbuilding'
+base.archivesName = 'effortlessbuilding-neoforge-1.21.1'
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+neoForge { version = '21.1.267' }
+
+def originalJar = file('../effortlessbuilding-4.2+1.21.1.jar')
+def upstreamManifest = new java.util.jar.JarFile(originalJar).withCloseable { jar ->
+    jar.manifest.mainAttributes.collectEntries { key, value -> [(key.toString()): value.toString()] }
+}
+// The delivered artifact is NeoForge-only. Keep upstream author and mixin metadata.
+upstreamManifest = upstreamManifest.findAll { key, value -> !key.startsWith('Fabric-') }
+dependencies { compileOnly files(originalJar) }
+
+// Forgix relocates common code under a loader prefix. Reproduce that namespace
+// for the edited class while keeping the editable source in upstream common/.
+def generateSphereSource = tasks.register('generateSphereSource') {
+    def originalSource = file('../effortless-building-multi/common/src/main/java/nl/requios/effortlessbuilding/buildmode/buildmodes/Sphere.java')
+    inputs.file originalSource
+    def destination = layout.buildDirectory.dir('generated/sources/sphere')
+    outputs.dir destination
+    doLast {
+        def target = destination.get().file('neoforge/nl/requios/effortlessbuilding/buildmode/buildmodes/Sphere.java').asFile
+        target.parentFile.mkdirs()
+        target.setText(originalSource.getText('UTF-8').replace('nl.requios.effortlessbuilding', 'neoforge.nl.requios.effortlessbuilding'), 'UTF-8')
+    }
+}
+sourceSets.main.java.srcDir generateSphereSource
+
+def generateMetadata = tasks.register('generatePatchedMetadata') {
+    inputs.file originalJar
+    inputs.property 'patchVersion', project.version.toString()
+    def destination = layout.buildDirectory.dir('generated/metadata')
+    outputs.dir destination
+    def patchVersion = project.version.toString()
+    doLast {
+        def target = destination.get().file('META-INF/neoforge.mods.toml').asFile
+        target.parentFile.mkdirs()
+        def text = new java.util.zip.ZipFile(originalJar).withCloseable { zip ->
+            zip.getInputStream(zip.getEntry('META-INF/neoforge.mods.toml')).withCloseable { it.getText('UTF-8') }
+        }
+        target.setText(text.replace('version = "4.2"', 'version = "' + patchVersion + '"'), 'UTF-8')
+    }
+}
+sourceSets.main.resources.srcDir generateMetadata
+
+tasks.withType(JavaCompile).configureEach {
+    options.release = 21
+    options.encoding = 'UTF-8'
+}
+tasks.named('jar', Jar) {
+    inputs.file originalJar
+    includeEmptyDirs = false
+    duplicatesStrategy = DuplicatesStrategy.EXCLUDE
+    from(zipTree(originalJar)) {
+        exclude 'neoforge/nl/requios/effortlessbuilding/buildmode/buildmodes/Sphere.class'
+        exclude 'META-INF/neoforge.mods.toml', 'META-INF/MANIFEST.MF'
+        // This artifact targets NeoForge only; the Fabric branch is not rebuilt.
+        exclude 'fabric.mod.json'
+        exclude 'META-INF/*.SF', 'META-INF/*.RSA', 'META-INF/*.DSA'
+    }
+    from('../effortless-building-multi/LICENSE') { into 'META-INF'; rename { 'LICENSE-effortless-building.txt' } }
+    from('../effortless-building-multi/common/src/main/java/nl/requios/effortlessbuilding/buildmode/buildmodes/Sphere.java') {
+        into 'META-INF/effortlessbuilding-spherefix/source'
+    }
+    manifest.attributes(upstreamManifest)
+    manifest.attributes('Implementation-Title': 'neoforge',
+            'Specification-Version': project.version,
+            'Implementation-Version': project.version,
+            'Upstream-Commit': '5e38603322cf30b120283a06e796b36dc43c1509')
+}

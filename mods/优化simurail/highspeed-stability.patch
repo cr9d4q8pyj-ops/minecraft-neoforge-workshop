@@ -1,0 +1,58 @@
+diff --git a/src/main/java/com/crystaelix/simurail/config/SimurailPhysicsConfig.java b/src/main/java/com/crystaelix/simurail/config/SimurailPhysicsConfig.java
+index 9e4dcd8..08a7aa9 100644
+--- a/src/main/java/com/crystaelix/simurail/config/SimurailPhysicsConfig.java
++++ b/src/main/java/com/crystaelix/simurail/config/SimurailPhysicsConfig.java
+@@ -25,6 +25,7 @@ public class SimurailPhysicsConfig extends SimurailBaseConfig {
+ 	public final ConfigFloat bogeyRollSpringMaxTorque = f(10000, 0, Short.MAX_VALUE, "springMaxTorque", Units.torque, Comments.bogeyRollSpringMaxTorque);
+ 
+ 	public final ConfigGroup axle = group(1, "axle", "Physics Bogie Axles");
++	public final ConfigBool axleSpeedDerailmentEnabled = b(false, "speedDerailmentEnabled", Comments.axleSpeedDerailmentEnabled);
+ 	public final ConfigFloat axleSpacingUpdateTime = f(2, 0, 10, "spacingUpdateTime", Units.time, Comments.axleSpacingUpdateTime);
+ 	public final ConfigFloat axlePassiveLinearDamping = f(100, 0, Short.MAX_VALUE, "passiveLinearDamping", Units.damping, Comments.axlePassiveLinearDamping);
+ 	public final ConfigFloat axlePassiveAngularDamping = f(1, 0, Short.MAX_VALUE, "passiveAngularDamping", Units.angularDamping, Comments.axlePassiveAngularDamping);
+@@ -83,6 +84,7 @@ public class SimurailPhysicsConfig extends SimurailBaseConfig {
+ 		static String bogeyRollSpringMomentMultiplier = "Roll spring moment multiplier between the Physics Bogie and its pivot.";
+ 		static String bogeyRollSpringMaxTorque = "Roll spring maximum torque between the Physics Bogie and its pivot.";
+ 
++		static String axleSpeedDerailmentEnabled = "Allow exceeding the track curvature speed limit to release wheel-rail constraints and cause derailment. Disabled by default for high-speed running.";
+ 		static String axleSpacingUpdateTime = "Time to update the axle spacing when changed for the axles of the Physics Bogie.";
+ 		static String axlePassiveLinearDamping = "Passive linear damping between an axle of the Physics Bogie and its track.";
+ 		static String axlePassiveAngularDamping = "Passive angular damping between an axle of the Physics Bogie and its track.";
+diff --git a/src/main/java/com/crystaelix/simurail/content/bogey/PhysicsBogeyAxle.java b/src/main/java/com/crystaelix/simurail/content/bogey/PhysicsBogeyAxle.java
+index e2ab5ad..ff8a145 100644
+--- a/src/main/java/com/crystaelix/simurail/content/bogey/PhysicsBogeyAxle.java
++++ b/src/main/java/com/crystaelix/simurail/content/bogey/PhysicsBogeyAxle.java
+@@ -563,6 +563,9 @@ public class PhysicsBogeyAxle {
+ 
+ 	protected void updateLimits(ServerSubLevel subLevel, double timeStep) {
+ 		if(trackSegment != null) {
++			// Use this step's curvature before projecting it into axle-local directions.
++			double t = trackSegment.projectT(trackAxleFrame.position);
++			trackSubLevelPose.transformNormal(trackSegment.curvature(t, globalTrackCurvature));
+ 			kLateralSigned = globalTrackCurvature.dot(globalAxleFrame.lateral);
+ 			kLateral = Math.abs(kLateralSigned);
+ 			kVertical = globalTrackCurvature.dot(globalAxleFrame.vertical);
+@@ -601,12 +604,11 @@ public class PhysicsBogeyAxle {
+ 			zLimit *= scale.z();
+ 		}
+ 
+-		double t = trackSegment.projectT(trackAxleFrame.position);
+-		trackSubLevelPose.transformNormal(trackSegment.curvature(t, globalTrackCurvature));
++		boolean speedDerailmentEnabled = SimurailConfig.server().physics.axleSpeedDerailmentEnabled.get();
+ 		double speedSq = Mth.square(speed);
+ 		boolean checkVertical = (bogey.isInverted() || !bogey.options.allowVerticalMovement) && !bogey.staffRestrained;
+ 
+-		if(kLateral > SimurailMath.EPSILON) {
++		if(speedDerailmentEnabled && kLateral > SimurailMath.EPSILON) {
+ 			double lateralMaxSpeedFactor = trackType.lateralMaxSpeedFactor().getAsDouble();
+ 			double maxSpeedSq = lateralMaxSpeedFactor / kLateral;
+ 			if(speedSq > maxSpeedSq) {
+@@ -614,7 +616,7 @@ public class PhysicsBogeyAxle {
+ 			}
+ 		}
+ 
+-		if(checkVertical) {
++		if(speedDerailmentEnabled && checkVertical) {
+ 			if(Math.abs(kVertical) > SimurailMath.EPSILON && (bogey.isInverted() ? kVertical > 0 : kVertical < 0)) {
+ 				double verticalMaxSpeedFactor = trackType.verticalMaxSpeedFactor().getAsDouble();
+ 				double maxSpeedSq = verticalMaxSpeedFactor / Math.abs(kVertical);

@@ -1,0 +1,13 @@
+构建环境：Java 21，Gradle 9.2.1，NeoForge 21.1.248。
+
+把 TARGET_VERSIONS.json 中列出的三个原始 JAR 放在本工程同级的“原版”目录中。
+其中 DH 与车万女仆用于编译，狐梦伴岁用于原版数据兼容性回归测试。
+Windows：配置好 JAVA_HOME 后，在本工程运行 gradlew.bat build。
+macOS/Linux：配置好 JAVA_HOME 后，运行 ./gradlew build。
+第一次构建需要联网下载 Gradle、NeoForge 开发依赖。
+输出位于 build/libs。check/build 会自动执行 regressionTest。
+
+本补丁只针对固定的 DH 3.0.3-b、狐梦伴岁0.9.0-r76与车万女仆1.5.3接口。
+DH类名包含NeoForge打包后缀，Mixin全部使用remap=false。
+仅客户端加载菜单与按键Mixin；服务端加载DH命令权限和心愿纸条数据Mixin。
+魂符暂停通过车万女仆ToItem/ToMaid事件实施：LOWEST保存收起时间，HIGHEST恢复前校正日期。
